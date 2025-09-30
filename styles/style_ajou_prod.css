@@ -1,0 +1,74 @@
+/* Section principale */
+main {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Messages */
+main p {
+    text-align: center;
+    font-size: 1rem;
+    color: #ff0000;
+}
+
+/* Formulaire */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Label */
+form label {
+    font-weight: bold;
+    font-size: 1rem;
+    color: #333;
+}
+
+/* Champs d'entrée */
+form input[type="text"],
+form input[type="number"],
+form textarea,
+form input[type="file"] {
+    width: 100%;
+    padding: 0.7rem;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus,
+form textarea:focus,
+form input[type="file"]:focus {
+    border-color: #0056b3;
+    box-shadow: 0 0 3px rgba(0, 86, 179, 0.3);
+}
+
+/* Zone de texte */
+form textarea {
+    resize: vertical;
+}
+
+/* Bouton */
+form button {
+    padding: 0.8rem;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: none;
+    background-color: #0056b3;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+form button:hover {
+    background-color: #003f7f;
+}

@@ -1,0 +1,106 @@
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* Message du panier vide */
+.empty-cart {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #555;
+}
+
+/* Tableau du panier */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+}
+
+.cart-table th, .cart-table td {
+    border: 1px solid #ddd;
+    padding: 0.8rem;
+    text-align: center;
+}
+
+.cart-table th {
+    background-color: #007bff;
+    color: white;
+}
+
+.cart-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Total général */
+.total-price {
+    text-align: right;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    color: #333;
+}
+
+/* Boutons de commande */
+.command-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.command-buttons button {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.command-buttons button.clear {
+    background-color: #dc3545;
+    color: white;
+}
+
+.command-buttons button.clear:hover {
+    background-color: #c82333;
+}
+
+.command-buttons button.order {
+    background-color: #28a745;
+    color: white;
+}
+
+.command-buttons button.order:hover {
+    background-color: #218838;
+}
+
+/* Lien de retour */
+.back-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Bouton Supprimer */
+.remove-btn {
+    background-color: #ffc107;
+    color: black;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background-color: #e0a800;
+}

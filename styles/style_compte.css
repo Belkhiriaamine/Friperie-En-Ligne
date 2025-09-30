@@ -1,0 +1,76 @@
+/* Contenu principal */
+main {
+    padding: 30px 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form label {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333;
+}
+
+form input {
+    padding: 12px;
+    font-size: 1.1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+form button {
+    padding: 12px;
+    font-size: 1.1em;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #45a049;
+}
+
+/* Message de confirmation */
+p {
+    font-size: 1.1em;
+    text-align: center;
+    margin-top: 10px;
+}
+
+p.error-message {
+    color: red;
+}
+
+p.success-message {
+    color: green;
+}
+
+/* Responsivité */
+@media (max-width: 768px) {
+    main {
+        padding: 20px;
+    }
+    form {
+        gap: 12px;
+    }
+}
